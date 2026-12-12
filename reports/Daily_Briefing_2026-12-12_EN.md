@@ -1,125 +1,117 @@
 # 🌐 Global Tech Intelligence Briefing - 2026-12-12
 **Date:** 2026-12-12
-**Generated At:** 00:49
+**Generated At:** 23:22
 **Data Sources:** Hacker News, GitHub Trending, ArXiv
 
 ---
 
 ## 📰 Hacker News (Top Stories)
-### 1. [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
-🔥 1047 | 🕒 2026-12-11 18:57
+### 1. [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
+🔥 157 | 🕒 2026-12-12 21:44
 <details>
-<summary><strong>📖 Summary:</strong> Here's an analysis of the provided article, focusing on technical insights and practical a...</summary>
+<summary><strong>📖 Summary:</strong> Here's an analysis of the provided article, focusing on technical insights and practical e...</summary>
 
-Here's an analysis of the provided article, focusing on technical insights and practical applications:
+Here's an analysis of the provided article, focusing on technical insights and practical experience, organized as requested:
 
 **Background**
-OpenAI has introduced GPT-6.3 Astra, their latest flagship AI model, designed to enhance capabilities across coding, visual design, and professional work. This model aims to be smarter, faster, and a more effective collaborator, enabling end-to-end project development previously unattainable. Benchmarking data indicates GPT-6.3 Astra outperforms competitors like Gemini 4 Neon and Claude Fable 5.2 on several key metrics, notably achieving higher scores at a significantly lower cost per task.
+The article highlights a significant issue of image reuse and potential data manipulation within Alzheimer's research. The author, leveraging a "science error discovery engine," identified duplicated images across numerous high-impact research groups. This practice is particularly concerning given the field's history of retractions and investigations related to image manipulation, which have undermined key theories and drug development efforts. The author posits that a substantial portion of research errors likely remain undiscovered, impacting progress in a disease that affects millions and places a considerable economic burden on society.
 
 **Technical Implementation**
-GPT-6.3 Astra demonstrates advancements in several technical areas. It exhibits superior performance in agentic coding tasks, including code migration, achieving an 89.6% success rate on the Vals Code Migration benchmark. The model is also faster, with API serving speeds increased by 25% for both standard and fast modes. A significant new capability is its direct perception of motion and sound, allowing for a more nuanced understanding of context by integrating speech, audio, and action. For software engineering, it shows improved learning from existing project conventions and better judgment in involving human developers, particularly in debugging and issue resolution.
+The core technical insight lies in the automated detection of duplicated image data within research publications. The author's "science error discovery engine" likely employs image processing and comparison algorithms to identify figures that are pixel-for-pixel identical or highly similar, despite being presented as representing different experiments, specimens, or patient groups. The process is described as cost-effective, requiring minimal financial investment (under $100) and readily available hardware (a desktop GPU), suggesting the use of efficient computational methods for image analysis and comparison.
 
 **Application Scenarios**
-The practical applications of GPT-6.3 Astra span multiple engineering disciplines. In software and hardware engineering, it can generate more stylistically creative and responsive frontend designs, and it has proven adept at complex tasks like translating shaders between graphics APIs (e.g., DirectX/Vulkan to Metal). For physical engineering, it supports advanced tasks in mechanical and electrical engineering, including 3D model to 2D drawing conversion, complex circuit board layout, and simulation-driven design refinement. Its improved understanding of visual and audio data opens doors for more sophisticated analysis and interaction within engineering workflows.
+The primary application scenario demonstrated is the automated auditing of scientific literature for potential data integrity issues, specifically focusing on image reuse. This technique can be applied to any scientific field where visual data is critical to findings. By flagging suspicious image duplication, such tools can serve as a first-pass quality control mechanism, prompting further investigation by researchers, institutions, and journals. This has direct implications for improving the reliability of scientific literature, accelerating genuine progress by weeding out flawed research, and potentially saving significant resources currently allocated to investigating dead-end hypotheses or unreliable findings.
 
 **Summary**
-GPT-6.3 Astra represents a substantial leap in AI model capabilities, offering enhanced intelligence, speed, and cost-efficiency across a broad spectrum of technical domains. Its strengths in agentic coding, complex problem-solving, and multimodal understanding position it as a powerful tool for accelerating end-to-end development in software, hardware, and physical engineering. The model's ability to act as a more intuitive collaborator, coupled with its performance gains and reduced operational costs, makes it a compelling option for demanding engineering workflows.
+This analysis underscores the practical application of computational tools for identifying potential data integrity issues in scientific research, specifically image reuse in Alzheimer's studies. The author's approach demonstrates a cost-effective and efficient method for flagging duplicated figures, which can serve as an early warning system for research sloppiness or misconduct. The findings highlight the urgent need for robust automated verification processes to ensure the reliability of scientific literature, particularly in fields with significant societal and economic implications like Alzheimer's research, thereby fostering more accurate and impactful scientific advancement.
 
 </details>
 
 ---
-### 2. [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
-🔥 161 | 🕒 2026-12-11 21:32
+### 2. [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+🔥 434 | 🕒 2026-12-12 18:11
+<details>
+<summary><strong>📖 Summary:</strong> This analysis focuses on the technical content of the provided document, disregarding any ...</summary>
+
+This analysis focuses on the technical content of the provided document, disregarding any metadata.
+
+**Background**
+The document appears to be a preprint discussing the abc conjecture, a fundamental problem in number theory. The core of the conjecture relates the prime factors of three integers $a, b, c$ such that $a+b=c$. Specifically, it posits that for any $\epsilon > 0$, the inequality $c < K_\epsilon \cdot \text{rad}(abc)^{1+\epsilon}$ holds for a finite number of coprime integer triples $(a, b, c)$, where $\text{rad}(n)$ is the radical of $n$ (the product of distinct prime factors of $n$). This conjecture has far-reaching implications across various areas of number theory, including Fermat's Last Theorem and Diophantine equations.
+
+**Technical Implementation**
+While the provided text is a theoretical discussion of a mathematical conjecture, the "technical implementation" in this context refers to the rigorous mathematical proofs and arguments presented. The document likely details advanced mathematical techniques, potentially involving algebraic number theory, analytic number theory, or combinatorial methods, to construct a proof or provide strong evidence for the abc conjecture. This would involve defining specific mathematical objects, formulating lemmas and theorems, and meticulously demonstrating logical deductions to bridge the gap between established mathematical principles and the conjecture's statement. The complexity of such proofs often requires deep understanding of abstract algebra and sophisticated analytical tools.
+
+**Application Scenarios**
+The abc conjecture, if proven, would have profound implications for solving numerous unsolved problems in number theory. For instance, it would provide simpler and more unified proofs for many existing theorems, including bounds on the solutions to Diophantine equations and the distribution of prime numbers. It could also lead to new insights and the development of entirely new branches of mathematical research by providing a powerful tool for analyzing the relationships between additive and multiplicative structures of integers. Its impact would extend to cryptography and computer science, areas that heavily rely on number-theoretic principles.
+
+**Summary**
+The document delves into the theoretical underpinnings of the abc conjecture, a significant problem in number theory. The core technical insight lies in the relationship between the prime factorization of integers and their sums. While a direct computational "implementation" is not applicable, the document's value resides in its potential to present a rigorous mathematical proof. A confirmed proof would revolutionize number theory, simplifying existing results and opening new avenues for research, with potential downstream impacts on fields like cryptography.
+
+</details>
+
+---
+### 3. [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
+🔥 49 | 🕒 2026-12-12 21:13
 <details>
 <summary><strong>📖 Summary:</strong> Here's an analysis of the provided article, focusing on technical insights and practical e...</summary>
 
 Here's an analysis of the provided article, focusing on technical insights and practical experience:
 
 **Background**
-
-The article introduces Portable Markdown (PMD), a file format designed to encapsulate text content, styling, and embedded assets like fonts and images within a single file. The core innovation lies in its self-contained nature, aiming for consistent rendering across different environments without external dependencies. This addresses the common challenge of document portability and fidelity, where styling and content can drift when relying on separate stylesheets or linked assets.
+The project centers on implementing a CPU designed to execute OCaml bytecode on an FPGA, specifically a Digilent Nexys A7-100T. This approach differentiates itself from common FPGA projects like LED counters or soft RISC-V cores by leveraging OCaml's own abstract machine, ZINC, as the instruction set architecture. The core is developed using Hardcaml, an OCaml-based hardware description language, and validated against the existing ocamlrun reference interpreter. This choice allows for a unified development environment, where both the hardware design and its simulation/testing are handled within OCaml.
 
 **Technical Implementation**
-
-PMD leverages a combination of Markdown for content, a subset of CSS for styling, and base64 encoding for embedding fonts and pictures directly within the file. The rendering process, as described, relies on JavaScript and WebAssembly for layout and page generation within a browser. The reference implementation uses a `<pmd-view>` web component, requiring `pmd-view.js`, `pmd.js`, and `pmd.wasm` to be co-located. Crucially, the rendering engine draws each page as an image, with text overlaid, ensuring that no executable code from the document runs on the host page. This approach enhances security and predictability. The format also defines mechanisms for form fields, comments, and placeholders for signatures, all designed to be additive without altering the core document structure or pagination.
+The ZINC CPU is implemented as a 32-bit multi-cycle state machine (fetch, decode, execute) using Hardcaml's Always DSL. It processes 31-bit tagged integers and byte addresses, which efficiently utilizes memory. A key development technique is "lockstep checking," where the hardware execution is meticulously compared against the output of the OCaml debug runtime (ocamlrun) running the same bytecode. This involves comparing program counter, opcode, accumulator, environment, stack depth, and stack contents at each instruction step. The hardware design is integrated with a UART loader for receiving bytecode and data from a host system, and peripherals like a 7-segment display for instruction count and LEDs for opcode visualization.
 
 **Application Scenarios**
-
-PMD appears well-suited for scenarios demanding high document fidelity and ease of distribution. This includes generating reports, invoices, and forms where precise layout and content integrity are paramount. Its self-contained nature makes it ideal for offline use or environments with limited network connectivity. The ability to embed all necessary assets simplifies sharing and archiving, preventing broken links or missing resources. Furthermore, the `editable` attribute suggests potential applications in collaborative document editing or interactive form filling, where users can modify content directly within the rendered view. The described PDF export functionality with accessibility tagging further broadens its applicability for professional document production.
+This project demonstrates a novel approach to hardware design by embedding a high-level language's runtime directly into an FPGA. The immediate application is the successful execution of unmodified OCaml 5.5.2 toplevel code on the hardware. This opens possibilities for running OCaml applications directly on embedded FPGA platforms, potentially for specialized tasks where OCaml's strong typing and functional paradigms offer advantages. The use of Hardcaml and the unified OCaml development flow also highlights its potential for rapid prototyping and verification of complex hardware designs.
 
 **Summary**
-
-Portable Markdown offers a novel approach to document creation by integrating content, styling, and assets into a single, portable file. Its technical foundation in Markdown, CSS subset, and WebAssembly, coupled with a robust rendering strategy that treats pages as images, ensures consistent and secure presentation. This format holds significant promise for applications requiring reliable document fidelity, simplified distribution, and interactive capabilities, particularly in professional and administrative contexts.
+The ZINC project successfully integrates OCaml bytecode execution onto an FPGA by implementing a custom CPU in Hardcaml. The use of lockstep checking against the ocamlrun interpreter proved crucial for debugging and ensuring functional equivalence. The project also showcases the viability of open-source FPGA toolchains (Yosys, nextpnr) as a practical alternative to commercial tools like Vivado, despite some initial challenges with timing and peripheral support. This work presents an interesting fusion of software language runtime and hardware implementation, with potential implications for embedded systems development.
 
 </details>
 
 ---
-### 3. [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
-🔥 68 | 🕒 2026-12-11 23:10
+### 4. [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
+🔥 234 | 🕒 2026-12-12 17:02
 <details>
-<summary><strong>📖 Summary:</strong> Here's an analysis of the provided article content, focusing on technical insights and pra...</summary>
+<summary><strong>📖 Summary:</strong> Here's an analysis of the TableTop-Beamer article, focusing on technical insights and prac...</summary>
 
-Here's an analysis of the provided article content, focusing on technical insights and practical experience:
+Here's an analysis of the TableTop-Beamer article, focusing on technical insights and practical application:
 
 **Background**
-Cosmopolitan Libc aims to achieve "build-once, run-anywhere" for C/C++ applications, akin to Java but without a runtime or virtual machine. It achieves this by reconfiguring GCC and Clang to produce a POSIX-compliant polyglot executable format. This format is designed to run natively across a broad spectrum of operating systems, including Linux, macOS, Windows, FreeBSD, OpenBSD, NetBSD, and even bare-metal BIOS environments, all while striving for optimal performance and reliability. The recent v5.0.0 release signifies a substantial quality enhancement for the project.
+TableTop-Beamer is a hobby project designed to enhance the atmospheric immersion of tabletop board games through projection mapping. It leverages a short-throw ceiling projector to display dynamic animations directly onto the game board. The system allows for real-time triggering of these effects, such as alarms, lighting changes, or environmental backdrops, via a mobile device. A key feature is its integration with specific games like Nemesis and Nemesis: Lockdown, where a board camera can further automate effects based on the physical game state and even power an AI-controlled opponent.
 
 **Technical Implementation**
-Key technical advancements in v5.0.0 include the resolution of historical quirks, such as the transition from symbolic errno values to constants, which simplifies C/C++ language constructs. Significant improvements have been made to memory management with the introduction of thread-scalable `malloc()` and `realloc()` functions, leveraging a restartable sequence `dlmalloc` wrapper and cross-OS `cosmo_mremap()` optimizations. The release also brings new APIs like `open_memstream()` and a highly POSIX-conformant `fscanf()` implementation. On Windows, notable enhancements include improved path handling and a true `vfork()` implementation. Furthermore, the project now supports the C11 threads API and addresses `clock_gettime()` quirks on BSD systems. A critical improvement for cross-platform compatibility is the rewriting of GCC/Clang output assembly to replace Thread-Local Storage (TLS) operations with fast runtime function calls, eliminating the need for binary morphing on certain OSes.
+The core of TableTop-Beamer involves two synchronized browser instances: a control dashboard accessible on a phone or tablet, and an output view running fullscreen on a Raspberry Pi connected to the projector. Animations are defined as polygons representing rooms on the board, and these can be grouped into clusters for coordinated effects. Communication between clients and the server ensures real-time updates. A significant technical component is the use of a board camera for automatic projection calibration. This camera captures projected patterns to align the animation precisely with the physical board's geometry. For Nemesis and Nemesis: Lockdown, a local EdgeCrafter detector analyzes the camera feed to identify game components (miniatures, tokens, tracks) and trigger specific animations based on game events.
 
 **Application Scenarios**
-The technical improvements in Cosmopolitan Libc have direct implications for developing robust, portable C/C++ applications. The enhanced POSIX conformance and API availability, such as `open_memstream()` and improved `fscanf()`, simplify the development of standard-compliant code. The reliable `fcntl()` file lock implementation on Windows is particularly crucial for applications like SQLite, which depend on this functionality for concurrent access. The true `vfork()` on Windows and faster `fork()` across platforms benefit process management and efficiency. The ability to run natively across diverse environments without interpreters makes Cosmopolitan suitable for scenarios requiring high performance and minimal dependencies, such as system utilities, embedded systems, and cross-platform development tools.
+The primary application is to create dynamic, interactive atmospheres for board games, significantly boosting player immersion. Beyond general environmental effects, the system is tailored for complex games like Nemesis, enabling automatic responses to in-game events. For instance, a "fire" animation could trigger when a specific game condition is met, or an "intruder" alert could appear based on detected miniatures. The ability to scope effects to specific rooms or board tracks, combined with the camera's recognition capabilities, allows for highly contextual and responsive visual storytelling. The inclusion of pre-shipped board profiles for popular games streamlines setup for users.
 
 **Summary**
-Cosmopolitan Libc v5.0.0 represents a significant leap forward in its mission to enable truly portable C/C++ executables. By addressing fundamental issues like errno handling, memory management, and OS-specific API behaviors, the project enhances both developer experience and application reliability. The focus on native execution across multiple platforms, coupled with performance optimizations and improved POSIX compliance, positions Cosmopolitan as a compelling solution for developers seeking to build applications that run virtually anywhere without the overhead of traditional virtual machines or interpreters.
+TableTop-Beamer presents an innovative approach to enhancing tabletop gaming experiences through integrated projection mapping and real-time interaction. Its technical strengths lie in its synchronized browser architecture, robust projection calibration via camera input, and sophisticated game-state analysis for automated effects. While a hobby project, its modular design and focus on specific game integrations demonstrate a practical and engaging application of projection technology for immersive entertainment. The project actively encourages community contributions to improve its recognition models and expand its game support.
 
 </details>
 
 ---
-### 4. [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
-🔥 66 | 🕒 2026-12-11 22:46
+### 5. [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
+🔥 243 | 🕒 2026-12-12 17:42
 <details>
-<summary><strong>📖 Summary:</strong> Here's an analysis of the provided article, focusing on technical insights and practical e...</summary>
+<summary><strong>📖 Summary:</strong> Here's an analysis of the provided article, focusing on technical insights and practical i...</summary>
 
-Here's an analysis of the provided article, focusing on technical insights and practical experience:
+Here's an analysis of the provided article, focusing on technical insights and practical implications:
 
 **Background**
-
-The article details a security incident where an attacker exploited chained vulnerabilities within PostHog's internal systems over a two-day period. The primary objective of the attack was to exfiltrate secrets, specifically AI inference keys for providers like OpenAI, Anthropic, and Google. This incident highlights a common threat vector targeting organizations, particularly those with open-source models, which can be more susceptible to detailed scrutiny of their codebase.
-
-**Technical Implementation**
-
-The attack leveraged a chain of vulnerabilities, beginning with a bug in their MCP (likely a microservice communication protocol) server that allowed unauthorized requests to internal services. This was followed by exploitation of a SQL injection vulnerability in a deprecated internal endpoint, granting elevated account access. Further escalation occurred through a bug in validation logic. The attacker successfully queried internal systems, including a US database, and accessed names and email addresses of 321 customers. Crucially, 329 third-party AI provider keys were exfiltrated, often found in plain text within LLM traces, AI chats, and SQL queries sent to PostHog.
-
-**Application Scenarios**
-
-This incident underscores the critical importance of secure handling of sensitive credentials, especially API keys, within any application that integrates with third-party AI services. The attack vectors identified – plain text storage in logs, user input during setup, and within AI-generated content – are common pitfalls. The article implicitly suggests that robust input sanitization, secrets detection, and strict access controls for internal services are paramount. For organizations utilizing AI features, a layered security approach, including scanning for and masking sensitive data before it's logged or processed, is essential.
-
-**Summary**
-
-The PostHog incident serves as a stark reminder of the evolving threat landscape, particularly concerning AI-related secrets. The successful exploitation of chained vulnerabilities, leading to the exfiltration of AI keys and customer PII, emphasizes the need for continuous security auditing and proactive vulnerability management. PostHog's response, including immediate patching, user notification, and architectural improvements, demonstrates a commitment to transparency and resilience. The experience highlights the necessity for developers to implement stringent data handling practices, especially when dealing with sensitive credentials and AI integrations.
-
-</details>
-
----
-### 5. [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
-🔥 61 | 🕒 2026-12-10 14:04
-<details>
-<summary><strong>📖 Summary:</strong> Here's an analysis of the provided article, focusing on technical insights and practical e...</summary>
-
-Here's an analysis of the provided article, focusing on technical insights and practical experience:
-
-**Background**
-The project addresses common challenges with modern gaming for children, such as intrusive ads, unreliable parental controls, and difficulty managing playtime. The creator aimed to combine nostalgic gaming experiences with a tangible, controlled, and engaging interface for their kids. This led to the development of "Skiva," a custom retro game console designed to offer a physical interaction model for game selection and session management.
+The article details critical security vulnerabilities discovered in MediaTek's proprietary `mt_wifi` Access Point (AP) driver, which is prevalent in firmware for numerous consumer routers from brands like GL.iNet, ASUS, Xiaomi, TP-Link, and Cudy. Unlike the open-source `mt76` driver, `mt_wifi` integrates authentication, the 4-way handshake, SAE, and WPS directly within the kernel. These vulnerabilities were demonstrated on a GL.iNet GL-MT6000 router running firmware 4.11.4 (mt_wifi 7.6.7.1) by an attacker without prior knowledge of the Wi-Fi password. The disclosure was made without prior coordination with the vendor.
 
 **Technical Implementation**
-Skiva leverages a Raspberry Pi 5 as its core processing unit, running a custom application built with Rust. The core emulation capabilities are provided by `libretro`, supporting a range of classic consoles including SNES, N64, GBA, and PlayStation. Graphics and audio are handled by SDL3. A key technical innovation is the use of NFC tags embedded in 3D-printed "mini-vinyls" to represent individual games. Each game and player is identified by the unique ID of their NFC tag, which is then mapped to game profiles, time allowances, and save states. Two PN532 NFC readers, connected via separate I2C buses, manage these interactions. The system also incorporates HDMI-CEC for automatic TV wake-up and input switching, and an LED ring for visual time countdown. Save states are managed per player, preventing interference.
+The identified issues span several categories of Wi-Fi security protocols. Key vulnerabilities include an authentication bypass for WPA2/WPA3 through crafted association requests that exploit improper validation of RSN elements, enabling a handshake with a zero PMK. Another bypass exploits the reuse of stale SAE logins. Unauthenticated frame injection is possible during the initial association stages on WPA2 networks and after a specific bypass on WPA3. A significant finding is the passive recovery of WPA3 session keys by exploiting a predictable LFSR used for SAE random number generation. Additionally, predictable group keys, client disconnection bypasses for PMF, and pre-authentication denial-of-service (DoS) conditions via NULL pointer dereferences in OWE and EAPOL-Key frame handling are reported.
 
 **Application Scenarios**
-The primary application is a home entertainment system for children, offering a controlled and engaging way to play retro games. The physical interface, with its "mini-vinyls" and character tokens, transforms game selection into a tactile experience. The integrated time management, with automatic saving and session termination, provides an effective solution for parental controls. Beyond this core use case, the underlying architecture could be adapted for educational games, interactive storytelling, or any application requiring physical token-based interaction and session management. The companion Elixir/LiveView dashboard demonstrates a practical approach to remote administration and configuration.
+These vulnerabilities present a serious risk to the security and stability of networks utilizing affected MediaTek `mt_wifi` drivers. Attackers could potentially gain unauthorized access to WPA2/WPA3 protected networks, recover session keys for passive eavesdropping, inject malicious traffic, or disrupt network operations through DoS attacks, leading to router reboots. The lack of timely patches in widely deployed firmware versions exacerbates the risk. The article suggests a practical mitigation strategy for affected users: migrating to OpenWrt and utilizing the open-source `mt76` driver, which handles authentication externally via hostapd.
 
 **Summary**
-Skiva represents a well-executed fusion of hardware and software engineering to create a unique retro gaming experience. The project highlights the power of combining a Raspberry Pi with `libretro` for robust emulation, while innovative use of NFC and 3D printing provides a novel physical interface. The implementation of per-player time limits and automatic save states effectively addresses parental control concerns. The use of Rust for the core runtime, coupled with SDL3 and Elixir for the dashboard, showcases a modern and efficient technology stack. The project's success lies in its ability to deliver both technical sophistication and a highly engaging, user-friendly experience for its target audience.
+The `mt_wifi` AP driver from MediaTek suffers from a range of severe security flaws, including authentication bypasses for WPA2/WPA3, SAE key recovery, unauthenticated frame injection, predictable group keys, and pre-authentication DoS vulnerabilities. These issues, discovered through over-the-air attacks, compromise the integrity and confidentiality of wireless networks. Given the widespread use of this driver in consumer routers and the slow pace of vendor patching, users are advised to consider migrating to open-source alternatives like the `mt76` driver with hostapd for a more secure Wi-Fi infrastructure.
 
 </details>
 
@@ -128,177 +120,174 @@ Skiva represents a well-executed fusion of hardware and software engineering to 
 > Projects with the highest star growth in the past 24 hours
 
 ### 1. [mksglu/context-mode](https://github.com/mksglu/context-mode)
-⭐ **Stars:** 36824
+⭐ **Stars:** 37875
 > 📝 Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
 <details>
-<summary><strong>🤖 AI Summary:</strong> This analysis focuses on the technical aspects of the 'Context Mode' plugin, excluding non...</summary>
+<summary><strong>🤖 AI Summary:</strong> This analysis focuses on the technical aspects of the 'Context Mode' plugin, derived from ...</summary>
 
-This analysis focuses on the technical aspects of the "Context Mode" plugin, excluding non-technical metadata.
+This analysis focuses on the technical aspects of the "Context Mode" plugin, derived from the provided README.
 
 **Project Purpose:**
-Context Mode is designed to address a fundamental limitation in AI coding agents: the finite nature of their context windows. By intercepting and processing tool outputs, the plugin prevents large or irrelevant data from consuming valuable context space. This allows agents to operate more efficiently, especially during complex tasks like debugging or extended coding sessions, by providing only the necessary information. The core value proposition is to enhance agent performance and usability without compromising data privacy, as all processing and storage remain local.
+Context Mode is designed to enhance the capabilities of coding agents by efficiently managing their context windows. Its primary goal is to prevent large tool outputs from overwhelming the agent's limited context, thereby improving performance and enabling the processing of more extensive information. The plugin operates locally, ensuring data privacy and offline functionality, and is offered as a free, open-source solution.
 
-**Implementation Methods:**
-The plugin operates by running a local sandbox and hooks alongside the coding agent. When an agent executes a tool, Context Mode intercepts the full output. This output is then stored in a local SQLite index, effectively creating a persistent, searchable repository for tool results on a per-project basis. The plugin then intelligently extracts and provides only the relevant portions of this stored data back to the agent's context window, significantly reducing the data footprint. A notable feature is "Code Mode," where the agent generates a script, and only the script's printed output is fed into the context, further optimizing information flow.
+**Implementation Methods and Technical Features:**
+The plugin works by intercepting tool outputs and storing the full, raw data in a local SQLite index on the user's machine. When an agent requires specific information, Context Mode retrieves and provides only the relevant portion, significantly reducing the data size passed into the agent's context. This is achieved through local sandboxing of tool execution and indexing mechanisms. A notable feature is "Code Mode," where agents generate short scripts instead of directly processing data, with only the script's printed output being fed back into the context. Benchmarks indicate substantial reductions in output size, with a median of 99.4% savings for large outputs.
 
-**Technical Features & Benefits:**
-Key technical features include its entirely local operation, ensuring zero telemetry and offline functionality after installation. The use of SQLite for indexing provides efficient local storage and retrieval. Benchmarks indicate a dramatic reduction in data size passed to the agent's context window, with median replies being 99.4% smaller than raw output for large data sets. This translates to substantial token savings, estimated at around 70K-80K tokens reduced to under 1K for typical debugging sessions. The plugin's architecture supports integration with multiple coding agents and MCP tools, offering a flexible solution for enhancing AI agent workflows.
+**Technical Highlights and Architecture:**
+Key technical features include its local execution model, which eliminates telemetry and ensures all data resides on the user's machine, specifically within `~/.context-mode`. The system relies on local processes for hooks, sandboxing, and search, leveraging SQLite for data storage and indexing. The plugin supports offline operation after installation, as it utilizes local SQLite databases and user-provided runtimes. The architecture is designed to integrate with various coding agents and MCP (Multi-Command Platform) tools, as evidenced by its compatibility with 10 coding agents and 9 MCP tools. The project also differentiates itself with "Context Mode Gateway," a separate hosted service for advanced features like session searchability and cross-session learning, though the core plugin remains free and local.
 
 </details>
 
 ---
-### 2. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
-⭐ **Stars:** 85224
-> 📝 A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+### 2. [zed-industries/gpui](https://github.com/zed-industries/gpui)
+⭐ **Stars:** 5978
+> 📝 A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 
 <details>
-<summary><strong>🤖 AI Summary:</strong> This `security-audit` skill transforms a coding agent into a sophisticated security audito...</summary>
+<summary><strong>🤖 AI Summary:</strong> GPUI is a GPU-accelerated UI framework for Rust, designed for high performance and a famil...</summary>
 
-This `security-audit` skill transforms a coding agent into a sophisticated security auditor. Its primary purpose is to systematically analyze codebases for vulnerabilities. It can perform a comprehensive audit of an entire repository or specifically review changes within a CI pipeline against a baseline. A key feature is its ability to reproduce findings in an isolated sandbox environment through a multi-phase workflow executed by specialized agents. This approach is rooted in Cloudflare's vulnerability discovery harness, indicating a robust and scalable design.
+GPUI is a GPU-accelerated UI framework for Rust, designed for high performance and a familiar developer experience. Its primary purpose is to enable the creation of fast, responsive, and visually rich native applications across multiple platforms, including macOS, Windows, Linux, and WebAssembly. The framework is actively developed and powers production applications like Zed and Delta, indicating a focus on stability and real-world usability despite its pre-1.0 status.
 
-The implementation leverages a modular, agent-based architecture. Users interact with the coding agent through natural language prompts, such as "security audit this codebase." The agent then intelligently selects the appropriate workflow, estimates execution time and cost, and seeks user confirmation before proceeding with sensitive operations like sending package names to advisory databases or fetching dependency source code. The core of the audit process involves multiple, independent agents working in concert. The skill is designed to be integrated into various coding agent frameworks, requiring Node.js 18+ and Git.
+The implementation of GPUI leverages direct access to platform-specific graphics APIs such as Metal, DirectX 11, and wgpu for rendering. This approach allows for drawing directly to the screen at high frame rates (targeting 120fps). For layout and styling, GPUI adopts a declarative paradigm reminiscent of modern web frameworks, using Rust method calls that mimic the conciseness of Tailwind CSS classes. This includes support for familiar concepts like flexbox, spacing, colors, borders, and hover states.
 
-Technically, the skill offers several distinct workflows. It can perform a full codebase audit, a targeted review of branch changes, or generate a threat model file. The audit process is designed to be thorough, with findings presented with detailed attack paths, impact assessments, and proposed fixes, further validated by an independent check. The system emphasizes transparency, informing users about planned actions, resource utilization, and potential costs. While the default audit does not execute code, it provides strong leads for potential vulnerabilities that require further confirmation. The skill's design allows for multiple runs to improve defect discovery, with findings aggregated into a single report.
+A key technical feature is its declarative view system combined with explicit state management. Developers define UI structures by updating plain Rust structs and then notifying the framework (via `cx.notify()`) to trigger a re-render. Notably, GPUI eschews a Virtual DOM and hooks, opting for a more direct state-to-UI update mechanism. This design choice, coupled with its native rendering capabilities, contributes to its performance goals. The framework also includes features for accessibility and provides comprehensive documentation and examples for developers.
 
 </details>
 
 ---
 ### 3. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
-⭐ **Stars:** 23042
-> 📝 AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+⭐ **Stars:** 23881
+> 📝 AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
 
 <details>
-<summary><strong>🤖 AI Summary:</strong> LangBot is an open-source platform designed to integrate AI agents into various chat appli...</summary>
+<summary><strong>🤖 AI Summary:</strong> LangBot is an open-source project designed to integrate AI agents into various chat platfo...</summary>
 
-LangBot is an open-source platform designed to integrate AI agents into various chat applications, facilitating community management, team assistance, and customer support. Its core purpose is to democratize the use of Large Language Models (LLMs) within conversational interfaces, enabling users to deploy AI capabilities without extensive coding or infrastructure management. The platform aims to automate routine tasks, provide instant answers to common queries, and enhance team productivity by bringing AI directly into familiar communication channels like Slack, Discord, Telegram, and WeChat.
+LangBot is an open-source project designed to integrate AI agents into various chat platforms for community management, team assistance, and customer service automation. Its core purpose is to enable users to deploy AI capabilities directly within their existing communication channels, such as Slack, Discord, Telegram, WeChat, and QQ. The platform aims to reduce manual workload by automating routine tasks, answering common questions, and facilitating information retrieval within these chat environments.
 
-The implementation of LangBot emphasizes flexibility and ease of use. Users can opt for a managed cloud service, LangBot Cloud, which offers a free tier with pre-configured models and simplified platform integrations. For those preferring self-hosting, the project provides straightforward installation scripts for macOS and Linux via `curl` and for Windows using PowerShell. These scripts automate the setup of the LangBot CLI (`lbctl`) and either a native Python environment or Docker. Docker Compose is also supported for more controlled deployments. This multi-pronged approach caters to users with varying technical expertise and infrastructure preferences.
+The implementation of LangBot offers flexible deployment options. Users can opt for the managed LangBot Cloud service, which requires no coding or server management and includes built-in models. Alternatively, for those preferring self-hosting, the project provides a straightforward one-line installation script for macOS and Linux, and a PowerShell script for Windows. This script automatically sets up the necessary Python environment or utilizes Docker, abstracting away much of the complexity. Docker Compose is also supported for more controlled deployments, and advanced options like Kubernetes are available for enterprise-level scalability.
 
-Key technical features include a visual workflow editor for designing bot logic, live debugging capabilities, and monitoring tools, as indicated by the overview image. The platform supports integration with external workflow tools like n8n, allowing for the orchestration of complex automated tasks. LangBot also facilitates the creation of knowledge bases from community documentation, FAQs, and product guides, enabling AI agents to provide informed responses. Furthermore, it offers an extension marketplace, suggesting a modular architecture that allows for future expansion and customization of bot functionalities.
+Key technical features include a visual workflow editor for building custom automations, allowing integration with external tools like n8n. LangBot supports connecting to various AI models and offers a knowledge base functionality to train bots on specific documentation or FAQs. The platform also features a marketplace for extensions, suggesting a modular architecture that allows for future expansion and customization of AI agent capabilities. The emphasis on multi-platform support and ease of deployment, whether through a cloud service or self-hosted solutions, makes LangBot an accessible tool for a broad range of technical and non-technical users.
 
 </details>
 
 ---
-### 4. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
-⭐ **Stars:** 92931
-> 📝 Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+### 4. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+⭐ **Stars:** 39144
+> 📝 ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 
 <details>
-<summary><strong>🤖 AI Summary:</strong> This analysis focuses on the technical aspects of the World Monitor project, excluding met...</summary>
+<summary><strong>🤖 AI Summary:</strong> ARTEX is a self-hosted, LLM-driven platform designed for autonomous penetration testing. I...</summary>
 
-This analysis focuses on the technical aspects of the World Monitor project, excluding metadata.
+ARTEX is a self-hosted, LLM-driven platform designed for autonomous penetration testing. Its core purpose is to automate offensive security assessments by decomposing high-level goals into actionable intents, which are then executed by specialized worker agents. This approach moves beyond simple command execution, aiming for a continuous and goal-oriented testing loop. A key differentiator is its emphasis on auditability and evidence collection, ensuring that every finding is directly linked to the specific assets and HTTP traffic that validate it.
 
-**Project Purpose and Scope:**
-World Monitor is designed as a real-time global intelligence dashboard. Its core function is to aggregate news, monitor geopolitical events, and track infrastructure, all within a unified interface for situational awareness. The project appears to offer specialized variants, such as "Tech," "Finance," "Commodity," "Happy," and "Energy," suggesting a modular approach to cater to different monitoring needs and user interests. This broad scope indicates an ambition to provide comprehensive global insights.
+The implementation leverages a multi-agent architecture. A central planner orchestrates the testing process, breaking down objectives into smaller tasks. These tasks are then delegated to worker agents, which are responsible for running actual security tools. The system meticulously records all findings and their supporting evidence, storing this information within two interconnected graphs: one representing the target's known assets and the other detailing the progression of the penetration test. This dual-graph approach provides a comprehensive audit trail, clearly distinguishing between discovered vulnerabilities and the methods used to find them.
 
-**Implementation and Technical Features:**
-The project leverages TypeScript for its development, signaling a commitment to a strongly-typed and modern JavaScript ecosystem. This choice typically leads to improved code maintainability and reduced runtime errors. The presence of various SDKs (npm, pip, RubyGems, Go) suggests a multi-platform strategy, allowing integration and consumption of World Monitor's data and functionality across different programming languages and environments. The availability of desktop application downloads for Windows, macOS, and Linux further emphasizes its reach and accessibility.
-
-**Architecture and Delivery:**
-The project's architecture appears to support both a web-based dashboard and a terminal interface, indicated by the `npx worldmonitor` command. This hybrid delivery model caters to users who prefer graphical interfaces and those who operate primarily within command-line environments. The mention of AI-powered news aggregation implies the use of natural language processing and machine learning techniques for data processing and insight generation, though specific details on these AI components are not provided in the excerpt. The AGPL v3 license suggests a commitment to open-source principles with copyleft provisions.
+ARTEX incorporates several technical features to enhance its autonomy and security. It includes robust control mechanisms such as human-in-the-loop approval gates, scope and denial lists, budget limitations (token and turn counts), and a target noise governor to prevent excessive probing. For evidence gathering, it integrates a recording MITM proxy and a browser extension to capture and associate HTTP requests and responses directly with findings. The platform is designed for self-hosting and model-agnosticism, supporting various LLM providers (Anthropic, OpenAI, Ollama) and packaged as a single Go binary with an embedded Next.js UI, utilizing PostgreSQL for data storage.
 
 </details>
 
 ---
-### 5. [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)
-⭐ **Stars:** 23458
-> 📝 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
+### 5. [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)
+⭐ **Stars:** 2189
+> 📝 
 
 <details>
-<summary><strong>🤖 AI Summary:</strong> This repository, 'Khazix Skills,' offers a collection of practical AI skills designed for ...</summary>
+<summary><strong>🤖 AI Summary:</strong> This project, 'Path of Building 2 Community,' is an offline build planner designed for the...</summary>
 
-This repository, "Khazix Skills," offers a collection of practical AI skills designed for integration with AI agents. The primary purpose is to enhance agent capabilities by providing structured instruction sets that enable agents to perform complex tasks more effectively and efficiently. These skills are presented as ready-to-use components, developed and tested by the author in their own projects, aiming to reduce development overhead and streamline workflows.
+This project, "Path of Building 2 Community," is an offline build planner designed for the game "Path of Exile 2." Its primary purpose is to empower players to meticulously plan and optimize their character builds by simulating various game mechanics. The tool aims to provide a comprehensive environment for theorycrafting, allowing users to explore different skill, passive tree, and item configurations to understand their impact on character performance.
 
-The implementation method centers around the [Agent Skills](https://agentskills.io) open standard. Each skill is a self-contained directory containing necessary scripts and reference materials, designed to be directly loadable by any agent supporting this standard. This includes a wide range of popular AI development tools such as Claude Code, Codex, and over 40 other compatible agents. Installation is straightforward, either by directly referencing the GitHub repository URL for a specific skill or by installing the entire collection as a plugin. The project emphasizes that these skills often require agents to have file read/write and internet access permissions, as they go beyond simple text-based interactions.
+The implementation focuses on robust calculation engines for both offensive and defensive capabilities. This includes detailed DPS estimations, damage over time calculations, and accurate representations of life, mana, and energy shield totals. The planner accounts for a wide array of in-game modifiers, such as auras, buffs, charges, curses, and monster resistances, to provide realistic effective DPS figures. Furthermore, it supports complex mechanics like life/mana reservations and offers detailed breakdowns of how stats are derived, fostering transparency and understanding. The integration of a passive skill tree planner, complete with support for various jewel types and alternate path tracing, allows for intricate build design.
 
-Key technical features include a diverse set of seven distinct skills. "agent-cast" facilitates multi-model collaboration, allowing an agent to orchestrate other AI tools for tasks like proposal generation, code review, and collaborative development. "leader" focuses on transforming vague ideas into clear, actionable goals that an AI can independently pursue. "storage-analyzer" provides a disk space analysis and cleanup utility. "aihot" enables agents to query AI news and trends from aihot.news without requiring API keys. "neat-freak" automates project documentation alignment and rule auditing. "hv-analysis" generates in-depth research reports on products, companies, or concepts. Finally, "khazix-writer" allows agents to adopt the author's writing style for long-form content. The project is built with Python 3.9+ and aims for cross-platform compatibility across macOS, Windows, and Linux.
+Key technical features include a dynamic skill planner that accommodates multiple active and supporting skills, with automatic application of socketed and granted gem modifiers. The item planner is particularly sophisticated, enabling users to import items via copy-paste, automatically applying quality, and offering a searchable database of unique items with customizable modifier rolls. A notable aspect is the integrated item crafting system, which allows for the creation of custom rare items by selecting base types, prefixes, suffixes, and even custom modifiers like those from Masters and Essences. This level of detail ensures that players can accurately model their intended gear. The tool also supports importing existing character data, sharing builds via codes, and features an automatic update mechanism for seamless maintenance.
 
 </details>
 
 ---
 ## ✨ GitHub (New & Shiny)
 ### 1. [tiann/iDroid](https://github.com/tiann/iDroid)
-⭐ **Stars:** 8084
+⭐ **Stars:** 10013
 > 📝 Open an app. You're in iOS.
 
 <details>
-<summary><strong>🤖 AI Summary:</strong> This analysis focuses on the core technical aspects of the iDroid project, as presented in...</summary>
+<summary><strong>🤖 AI Summary:</strong> This analysis focuses on the core technical aspects of the iDroid project, excluding extra...</summary>
 
-This analysis focuses on the core technical aspects of the iDroid project, as presented in the provided README.
+This analysis focuses on the core technical aspects of the iDroid project, excluding extraneous metadata.
 
-**Project Purpose and Core Innovation:**
-iDroid aims to enable users to run an unmodified iOS operating system directly on their Android devices, within a standard application. The key innovation lies in achieving this without requiring root access, device flashing, or CPU emulation. This approach allows for a seamless integration, where iOS functions as an application layer on top of the Android host, preserving the integrity of the underlying Android system. The project emphasizes native performance by leveraging the shared arm64 architecture between the two operating systems.
+**Project Purpose:**
+iDroid aims to enable users to run an unmodified iOS system directly on their Android devices, functioning as a standard application. This is achieved without requiring root access, device flashing, or CPU emulation. The project's primary goal is to provide a native iOS experience within an Android environment, allowing access to the iOS Home Screen and applications.
 
-**Implementation Methods and Kernel Replacement:**
-The project's technical foundation is built upon replacing the iOS kernel, XNU, with a custom-developed component named `ikernel`. This `ikernel` acts as an intermediary, intercepting system calls made by iOS applications and services via Android's `seccomp` mechanism. It then translates these calls into actions that the Android Linux kernel can understand, effectively simulating the necessary kernel functionalities for iOS. Each iOS process is managed as a distinct Linux process within the iDroid application's sandbox, sharing kernel state through shared memory.
+**Implementation Methods:**
+The core of iDroid's functionality lies in its custom kernel replacement, `ikernel`. This `ikernel` intercepts system calls made by the iOS system and provides the necessary responses, effectively simulating Apple's XNU kernel. iOS processes are then run as standard Linux processes within the iDroid application's sandbox, sharing kernel state via shared memory. For graphics, iDroid leverages hardware acceleration by translating Metal API calls to Vulkan on supported GPUs, with a CPU rendering fallback. Essential hardware components like touch, display, audio, and sensors are exposed to iOS as if they were native devices.
 
-**Technical Features and Performance:**
-iDroid boasts several notable technical features designed to provide a near-native iOS experience. It achieves hardware-accelerated graphics by translating iOS's Metal API calls to Vulkan, which can then be rendered by the Android device's GPU. A fallback to CPU rendering is provided for unsupported GPUs. The project also integrates essential hardware components, including full-screen touch and gestures, physical Android volume keys, and audio output, directly into the iOS environment. Network access is facilitated by sharing the Android device's outbound connection, while internal iOS services remain sandboxed. The ability to install unencrypted `.ipa` applications further enhances its utility.
+**Technical Features:**
+iDroid offers several key technical features. It operates as an ordinary Android app, ensuring the host system remains untouched and allowing for clean shutdown or uninstallation. The use of native execution on the ARM64 CPU provides high performance, with rapid boot times to the iOS Home Screen. Hardware-accelerated graphics via Vulkan are supported for enhanced visual performance. The project also integrates full-screen touch and gesture support, compatibility with Android volume keys, and seamless audio output. Furthermore, iDroid allows for internet access for iOS apps by sharing the Android device's network connection and supports the installation of unencrypted `.ipa` applications.
 
 </details>
 
 ---
 ### 2. [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
-⭐ **Stars:** 6220
+⭐ **Stars:** 6475
 > 📝 Game-Anything: Play Games. Learn Anything
 
 <details>
-<summary><strong>🤖 AI Summary:</strong> This project, Game-Anything, aims to revolutionize learning by transforming educational co...</summary>
+<summary><strong>🤖 AI Summary:</strong> This analysis focuses on the technical aspects of the Game-Anything project based on the p...</summary>
 
-This project, Game-Anything, aims to revolutionize learning by transforming educational content into interactive, AI-powered games. The core philosophy is "learn through play," emphasizing active engagement and immediate feedback over passive memorization. By embedding knowledge within game mechanics, users can apply concepts directly, experiment with different strategies, and gain a deeper understanding through repeated play and observation of consequences. The platform supports a wide array of subjects, from AI and computer science to music theory and courtroom procedures, suggesting a versatile framework for educational content creation.
+This analysis focuses on the technical aspects of the Game-Anything project based on the provided README content, excluding metadata.
 
-The implementation leverages modern web technologies, requiring Node.js 20.10+ and Python 3.10+. The project utilizes AI to facilitate the game creation process, as indicated by the "with AI" tagline and recent news updates mentioning "agents train on the same games" and "generated art by default." This suggests a sophisticated backend that can potentially generate game assets, logic, and even adapt gameplay based on AI models. The "Make your own game" section and the `ga verify` and `ga export` commands point towards a developer-centric workflow for creating and distributing these educational games.
+Game-Anything's core purpose is to transform learning into interactive gaming experiences, leveraging AI to create engaging educational content. It aims to move beyond passive memorization by embedding knowledge within game mechanics, allowing users to learn through decision-making, receive immediate feedback on their choices, and iteratively improve through replay. The platform supports a broad spectrum of learning domains, from AI and computer science to social sciences, arts, and business, suggesting a versatile framework for educational content creation.
 
-Key technical features highlighted include a flexible game templating system where users can select game mechanics, visual styles, and learning topics independently. The `ga verify` command suggests an automated testing and validation process to ensure games function as intended and accurately reflect the learning material. Furthermore, the `ga export` command indicates the ability to package games into a single, distributable file, facilitating offline play and easy sharing among educators and students. The recent updates also emphasize AI agent training and evaluation, implying a focus on developing intelligent agents that can interact with or even play these educational games.
+The implementation appears to be built upon a modern technology stack, requiring Node.js 20.10 or later and Python 3.10 or later. This suggests a hybrid approach, potentially utilizing Node.js for front-end or application logic and Python for AI-driven features or backend processing. The presence of CI workflows indicates a commitment to automated testing and continuous integration, ensuring code quality and stability. The project also promotes community contributions, with clear calls to action for making one's own games and exploring the GameHub, hinting at a modular or extensible architecture.
+
+Key technical features include the ability to create custom games, as evidenced by the "Make your own game" section. The platform's design facilitates the integration of AI, as implied by the tagline "with AI" and the mention of "AI Practice." The demonstration games, such as "Big-O Warehouse" for algorithms and "Street Band" for music theory, showcase how complex concepts are translated into interactive gameplay. The project also emphasizes community involvement through bug fixes and feature enhancements, indicating an active development process and a desire to foster a collaborative environment.
 
 </details>
 
 ---
 ### 3. [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
-⭐ **Stars:** 4977
+⭐ **Stars:** 5762
 > 📝 Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 
 <details>
-<summary><strong>🤖 AI Summary:</strong> This project, 'all-uncensored-ai,' aims to democratize access to powerful, locally-run art...</summary>
+<summary><strong>🤖 AI Summary:</strong> This project, 'all-uncensored-ai' (uai), aims to democratize access to powerful, locally-r...</summary>
 
-This project, "all-uncensored-ai," aims to democratize access to powerful, locally-run artificial intelligence models. Its core purpose is to provide users with an uncensored AI experience that is private, free, and operates entirely offline. It addresses the limitations of cloud-based AI services, such as content restrictions and data privacy concerns, by enabling users to deploy and manage their own AI models directly on their personal devices, including computers and smartphones.
+This project, "all-uncensored-ai" (uai), aims to democratize access to powerful, locally-run AI models by simplifying their deployment and optimization. It addresses the limitations of cloud-based AI, such as content restrictions, privacy concerns, and the complexity of manually selecting and configuring suitable models. The core value proposition is providing users with a private, free, and uncensored AI experience directly on their personal devices, including computers and smartphones.
 
-The implementation leverages existing open-source tools to simplify the complex process of selecting, installing, and configuring AI models. It intelligently assesses a user's hardware (GPU, RAM, disk space) to recommend and install the most suitable uncensored AI model. A key component is the integration with Ollama, a popular framework for running large language models locally. The project customizes Ollama's configuration, specifically adjusting the context length (from 8K to 64K) based on available memory, which is a significant improvement over Ollama's default settings and crucial for maintaining coherence in longer conversations.
+The implementation leverages Ollama as the underlying inference engine for running large language models. uai automates the crucial steps of hardware assessment (GPU, RAM, disk space) to intelligently select the most capable uncensored model that fits the available resources. It then installs Ollama and the chosen model, crucially optimizing the context window size (ranging from 8K to 64K tokens) based on available memory. This contrasts with Ollama's default, which can be restrictive on lower-VRAM GPUs. The project also includes a built-in refusal test (`uai test`) to benchmark the model's willingness to answer a range of prompts.
 
-Technically, the project offers several distinct advantages. It automates model selection based on hardware compatibility and performance benchmarks, including a "refusal test" to evaluate model responsiveness to a range of prompts. The installation process is streamlined via shell scripts for macOS/Linux and PowerShell for Windows, with options for direct execution or integration with coding agents. Furthermore, it extends its functionality to mobile devices, providing a simplified setup for iPhone and Android users. The project also includes an integration point for GrokBot, allowing external task delegation to the local AI model.
-
-</details>
-
----
-### 4. [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)
-⭐ **Stars:** 4353
-> 📝 Curated list of awesome Claude trading resources.
-
-<details>
-<summary><strong>🤖 AI Summary:</strong> This repository presents a comprehensive, open-source educational resource for learning qu...</summary>
-
-This repository presents a comprehensive, open-source educational resource for learning quantitative trading. Its primary purpose is to guide individuals from foundational concepts like the Sharpe ratio to the practical implementation of systematic trading strategies. The project emphasizes a structured learning path, integrating theoretical knowledge with hands-on coding and risk management practices, all within a GitHub environment.
-
-The implementation leverages a multi-faceted approach, combining a detailed learning map with a 30-day plan, a library of 44 trading strategies explained in plain English, and 13 runnable Python backtests. These backtests are designed to be realistic, incorporating factors like transaction costs and avoiding look-ahead bias, and are capable of offline execution. A significant technical feature is the deep integration of Claude AI, providing users with ready-made prompts, workflows, and setup guides for utilizing Claude as a coding assistant and risk manager.
-
-Key technical features include the provision of runnable Python backtests that are designed for accuracy and practical application. The project also offers extensive resources for using Claude AI in trading, including specific prompts and guidance on setting up Claude Code for development. Furthermore, it addresses critical aspects of quantitative trading such as honest backtesting, risk management, and specialized topics like on-chain and crypto quantitative finance. The inclusion of interactive 3D mathematical visualizations on a linked `.md` file enhances the learning experience for complex financial concepts.
+Key technical features include cross-platform compatibility (Windows, macOS, Linux) and mobile support (iOS, Android) through a dedicated app or manual file selection. The installation process is streamlined via shell scripts or PowerShell, with an option for Python 3.9+ direct execution. Notably, uai integrates with coding agents for automated setup and offers a bridge for external task execution via GrokBot, enhancing its utility as a personal AI assistant. The project also highlights its ranking system, which considers model freedom of response and knowledge base, alongside hardware fit and context length, differentiating it from other local AI solutions.
 
 </details>
 
 ---
-### 5. [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
-⭐ **Stars:** 3493
+### 4. [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
+⭐ **Stars:** 5740
 > 📝 VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 
 <details>
 <summary><strong>🤖 AI Summary:</strong> VODKA is a high-performance, standalone Windows x64 compatibility layer designed to run Xb...</summary>
 
-VODKA is a high-performance, standalone Windows x64 compatibility layer designed to run Xbox Series titles on PC. Its primary objective is to enhance the gaming experience by maximizing rendered frame rates, ensuring VRAM stability, and simplifying the setup process for users. The project operates independently of game developers and publishers, requiring users to provide their own legitimate copies of the Xbox Series titles.
+VODKA is a high-performance, standalone Windows x64 compatibility layer designed to run Xbox Series titles on PC. Its primary focus is on optimizing rendered frame rates, ensuring VRAM stability, and simplifying the setup process for users. It operates by running a user-supplied copy of the game, leveraging custom HLSL shaders that are either written from scratch or adapted from shader translation outputs. This approach aims to enhance the visual and performance aspects of games originally developed for the Xbox Series console.
 
-The implementation leverages custom-written or adapted HLSL shaders to achieve its performance goals. VODKA is specifically built and tested for NVIDIA GeForce RTX graphics cards, with explicit warnings against use on AMD or Intel hardware due to potential driver incompatibilities. System requirements include Windows 10/11 x64, an x86-64-v3 CPU with AVX2 support, and a Direct3D 12 GPU capable of Shader Model 6.6, Resource Binding Tier 3, and 32-lane waves. Hardware ray tracing is supported with DXR. The project also relies on the Microsoft Direct3D 12 Agility SDK and offers optional integration with DLSS, FidelityFX, Streamline, and SDL3 through its downloader.
+The implementation relies on modern graphics API features and hardware capabilities. It requires a Direct3D 12 capable GPU with support for enhanced barriers, Shader Model 6.6, Resource Binding Tier 3 for direct descriptor indexing, and 32-lane waves. Hardware ray tracing is supported if the GPU has DXR capabilities. NVIDIA GeForce RTX cards are the primary tested configuration, with experimental support for AMD Radeon RDNA 2 and newer. Specific AMD configurations may require driver-level workarounds for certain shaders. The project also integrates with Microsoft's Direct3D 12 Agility SDK and offers optional downloads for DLSS, FidelityFX, Streamline, and SDL3.
 
-VODKA provides both a user-friendly GUI launcher and command-line options for installation and execution. The GUI launcher facilitates easy setup, runtime installation, theme customization, control remapping, and quick graphics adjustments, with settings automatically saved and updates checked via GitHub Releases. The command-line interface offers granular control over runtime component downloads and environment variable configuration for advanced users. A key technical feature is the integrated Universal MFG-Unlocker, enabling native DLSS Frame Generation on RTX 20/30/40/50 series GPUs, offering significant visual quality improvements over FSR Frame Generation when combined with NVIDIA Reflex.
+Key technical features include a GUI launcher for simplified installation and configuration, offering options for per-user or portable installations. The launcher manages runtime installations, game settings, and controller configurations. It provides flexibility in controller input handling, including support for PlayStation controllers via SDL3 and options for input prioritization. Furthermore, VODKA allows users to manage game versions and customize settings like intro movie playback and cursor visibility. The project emphasizes user control over the gaming environment and a streamlined path to running Xbox Series titles on PC.
+
+</details>
+
+---
+### 5. [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)
+⭐ **Stars:** 4436
+> 📝 Curated list of awesome Claude trading resources.
+
+<details>
+<summary><strong>🤖 AI Summary:</strong> This GitHub repository, 'Awesome Claude Trading,' presents a comprehensive, open-source ed...</summary>
+
+This GitHub repository, "Awesome Claude Trading," presents a comprehensive, open-source educational resource and toolkit for individuals looking to learn quantitative trading. Its primary purpose is to guide users from foundational concepts, such as the Sharpe ratio, to the practical implementation of systematic trading strategies. The project leverages the capabilities of Claude AI as an integrated tutor, coder, and risk management assistant throughout the learning process, aiming to democratize access to quantitative trading knowledge.
+
+The project's implementation is structured around a multi-stage learning map and a curated collection of resources. It offers 44 trading strategies detailed in plain English, alongside 13 runnable Python backtests designed to incorporate realistic constraints like transaction costs and avoid look-ahead bias. A significant component is dedicated to "Claude for Trading," which includes pre-built prompts, workflows, and guidance on setting up Claude Code for trading-related tasks. The project also emphasizes robust backtesting and risk management principles to prevent common pitfalls.
+
+Key technical features include interactive 3D visualizations for mathematical concepts, accessible via a linked `hft.md` resource. The integration of Claude AI is a central technical innovation, with "Ask Claude" buttons directly launching `claude.ai` with context-specific prompts and "Open in Claude Code" buttons facilitating direct interaction within the repository. The project also touches upon specialized areas like on-chain and crypto quantitative trading, covering topics such as funding rates, basis trading, AMMs, and MEV. The modular structure, with distinct sections for learning maps, strategies, code, and Claude integration, allows users to navigate and focus on their specific learning paths.
 
 </details>
 
@@ -311,23 +300,19 @@ VODKA provides both a user-friendly GUI launcher and command-line options for in
 <details>
 <summary><strong>📄 Paper Summary:</strong> **Background**
 
-Current multimodal large language models (MLLMs) demonstrate promising cap...</summary>
+Current multimodal large language models (MLLMs) are advancing their capab...</summary>
 
 **Background**
 
-Current multimodal large language models (MLLMs) demonstrate promising capabilities in visual question answering (VQA) by integrating external search tools. However, existing systems exhibit superficial multimodal reasoning, primarily relying on single images and predominantly textual processing for retrieval and reasoning. Data generation pipelines also tend to be text-centric, treating images as mere retrieval cues rather than core components of the reasoning process. This approach fails to address critical challenges like aggregating evidence across multiple images, disambiguating visual information, and reasoning over distributed visual contexts.
+Current multimodal large language models (MLLMs) are advancing their capabilities in visual question answering by integrating external search tools. However, existing systems demonstrate a notable limitation: shallow multimodal reasoning. This is largely due to benchmarks and data generation pipelines that predominantly focus on single images and textual reasoning. Images often serve as mere retrieval cues, neglecting their integral role in complex reasoning processes. This approach fails to address critical challenges such as aggregating evidence from multiple images, disambiguating visual information, and reasoning over distributed visual context, which are essential for robust real-world applications.
 
-**Technical Implementation**
+**Technical Implementation & Application Scenarios**
 
-To address these limitations, the authors introduce MI-MMSearch, a novel benchmark designed to evaluate MLLMs on more complex multimodal reasoning tasks. This benchmark comprises 339 questions categorized into 1-image, 2-image, and 3-image settings. The tasks within MI-MMSearch necessitate joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources. This design deliberately prevents models from exploiting single-image or text-only shortcuts, forcing them to engage in deeper multimodal understanding.
-
-**Application Scenarios**
-
-The MI-MMSearch benchmark is particularly relevant for scenarios requiring sophisticated visual understanding and information synthesis from diverse sources. This includes complex visual question answering that demands cross-referencing information from multiple images, such as identifying differences between similar objects across different views or understanding a narrative spread across several visual frames. It also extends to applications where disambiguating visual elements based on context from other images is crucial, or where reasoning over distributed visual information is paramount for accurate decision-making.
+To address these shortcomings, the research introduces MI-MMSearch, a novel benchmark designed to quantify the limitations of current MLLMs in handling multi-image reasoning. This benchmark comprises 339 questions requiring joint reasoning over visual and textual evidence distributed across one, two, or three images, alongside external knowledge sources. This design intentionally prevents reliance on single-image or text-only shortcuts. Evaluations on state-of-the-art multimodal search agents reveal a significant performance drop as the number of images increases. This degradation points to failures in cross-image grounding, planning, and effective multimodal tool utilization, indicating a need for more sophisticated visual evidence integration.
 
 **Summary**
 
-The evaluation of state-of-the-art multimodal search agents on the MI-MMSearch benchmark reveals a significant performance degradation as the number of images increases. This highlights critical failures in cross-image grounding, planning, and the effective utilization of multimodal tools. The findings underscore the urgent need for MLLM-based research agents to achieve deeper integration and more robust reasoning capabilities over visual evidence, moving beyond current text-centric approaches and single-image dependencies.
+The presented work highlights a critical gap in current MLLM capabilities for visual question answering, specifically in deep multimodal reasoning across multiple images. The MI-MMSearch benchmark effectively demonstrates that existing agents struggle with tasks requiring cross-image evidence aggregation and distributed visual context reasoning. The observed performance degradation underscores the necessity for future MLLM research agents to achieve a deeper integration of visual evidence, moving beyond text-centric approaches to truly leverage the power of multimodal information. This will be crucial for developing agents capable of handling complex, real-world visual understanding tasks.
 
 </details>
 
@@ -335,13 +320,15 @@ The evaluation of state-of-the-art multimodal search agents on the MI-MMSearch b
 ### 2. [Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/abs/2612.17346v1)
 👤 **Authors:** Hongyang Du, Yunfei Xie, Cheng Wan
 <details>
-<summary><strong>📄 Paper Summary:</strong> This article introduces 'Code as Pixels,' a novel framework designed to bridge the gap bet...</summary>
+<summary><strong>📄 Paper Summary:</strong> This article introduces 'Code as Pixels,' a novel framework addressing limitations in curr...</summary>
 
-This article introduces "Code as Pixels," a novel framework designed to bridge the gap between precise programmatic control and the generative capabilities of diffusion models for image creation and editing. Traditional graphics pipelines separate scene construction from rendering, while current diffusion models excel at pixel-level realism but lack granular control over text, layout, and specific object placement. Existing methods for steering diffusion models, such as latent space manipulation, often result in entangled representations that are difficult to manage. Code as Pixels proposes a paradigm shift by advocating for explicit pixel-space control.
+This article introduces "Code as Pixels," a novel framework addressing limitations in current image generation and editing models, particularly their struggle with precise control over text, layout, and structure. Traditional graphics pipelines separate scene construction from rendering, while modern diffusion and flow-matching models excel at photorealism but lack granular control via natural language prompts. Existing methods for steering these models, such as latent space manipulation, often result in entangled representations that are difficult to manage. Code as Pixels proposes a paradigm shift, advocating for explicit pixel-space control to achieve deterministic outcomes.
 
-The core technical innovation lies in its training-free approach, which leverages language model programs to guide image diffusion. At an intermediate stage of the diffusion process, the framework decodes the latent representation into an explicit pixel estimate. This estimate is then presented to a coding agent, which can inspect and edit individual pixels or regions based on programmatic instructions. Crucially, only the modified region is re-encoded and subjected to further denoising, making the editing process efficient and localized. This approach allows for deterministic control over image elements, overcoming the inherent stochasticity of diffusion models.
+The core technical innovation lies in a training-free framework that integrates language model programs to guide image diffusion. At an intermediate stage of the diffusion process, the clean latent estimate is decoded, allowing a coding agent to inspect and edit pixels directly. Crucially, only the modified regions are then re-encoded and denoised, preserving the integrity of the rest of the image. This approach enables precise manipulation that is not feasible in latent space.
 
-Code as Pixels demonstrates significant practical advantages in both text-to-image generation and image editing. In single-round text-to-image tasks, it achieves state-of-the-art performance on multiple benchmarks, outperforming established models. More notably, its ability to perform single-turn and drift-free multi-turn image editing without fine-tuning is a key breakthrough. By integrating deterministic code with diffusion, the framework enables precise, iterative refinements to existing images, a capability that has been a significant challenge for previous generative models. The scalability of this approach, where increased compute time further enhances performance, suggests its potential for even more sophisticated applications.
+Code as Pixels demonstrates significant practical advantages. In single-round text-to-image generation, it achieves state-of-the-art results on multiple benchmarks. More impressively, through a few refinement rounds, it empowers frozen text-to-image models to perform single-turn and drift-free multi-turn image editing without requiring any fine-tuning. This capability surpasses existing models in editing tasks and shows potential for further improvement with increased computational resources.
+
+In summary, Code as Pixels offers a compelling solution for achieving precise control in image generation and editing. By leveraging language models to generate explicit pixel edits at an intermediate diffusion stage, it bridges the gap between deterministic control and the generative power of diffusion models. This framework sets a new benchmark for text-to-image generation and, more significantly, enables robust and drift-free image editing without model retraining, paving the way for more sophisticated and controllable visual content creation.
 
 </details>
 
@@ -354,16 +341,20 @@ Code as Pixels demonstrates significant practical advantages in both text-to-ima
 Here's a technical analysis of the provided article, focusing on core insights and practical experience:
 
 **Background**
-Traditional methods for capturing 3D information of museum specimens sealed in containers, such as jars of preserving fluid or resin, are significantly hampered by the refractive properties of the container and its contents. Existing techniques like straight-ray methods struggle with refraction, while implicit methods are computationally prohibitive, rendering at less than one frame per second. Fast Gaussian methods are limited to simpler scenarios like single, thin glass surfaces. This presents a challenge for accurate 3D reconstruction and visualization of delicate or preserved artifacts.
+
+Traditional methods for capturing 3D models of museum specimens preserved in liquid or resin are hampered by the refractive properties of their containers. Existing techniques, such as implicit ray tracing, struggle with performance, rendering at less than one frame per second. Faster methods like Gaussian approaches are limited to simpler scenarios, unable to handle the complex light bending introduced by closed containers and internal media. This limitation necessitates a novel approach to accurately reconstruct objects within such challenging environments.
 
 **Technical Implementation**
-VITRO introduces a novel Gaussian ray tracing approach designed to handle refraction through closed containers and the enclosed medium. A key innovation is the separation of the container, medium, and object during the rendering process. This allows for the object to be rendered independently at an impressive 394 FPS, a substantial speedup (over 4,000x) compared to prior implicit methods. To address issues arising from real-world captures, such as occlusions and reflections that create a semi-transparent haze around the object, VITRO incorporates two novel priors. The Refracted Visual Hull (RVH) prunes empty space during training, and Referenced Iterative Dataset Update (Ref-IDU) leverages a diffusion model, guided by distorted photographs, to refine object-only renders and mitigate haze.
+
+The presented method, VITRO, introduces a Gaussian ray tracing approach that specifically addresses the challenges of refraction through closed containers and internal media. A key innovation is the separation of the container, medium, and object during rendering. This allows for the object to be rendered in isolation at significantly improved speeds, achieving 394 FPS, a substantial improvement over existing implicit methods. To overcome issues arising from occlusions and reflections in real-world captures, VITRO incorporates two prior techniques: a Refracted Visual Hull (RVH) to identify empty space during training, and a Referenced Iterative Dataset Update (Ref-IDU). Ref-IDU leverages a diffusion model, guided by the captured distorted photographs, to refine object-only renders and mitigate haze artifacts.
 
 **Application Scenarios**
-The primary application of VITRO is the accurate 3D reconstruction and visualization of museum specimens preserved within refractive media. This technology can significantly improve the digital archiving and accessibility of such collections. The method demonstrates quantitative improvements, reducing Chamfer distance by half compared to leading baselines on synthetic data. Furthermore, on real specimens, the integration of RVH and Ref-IDU demonstrably reduces haze by approximately two-thirds, particularly enhancing the quality of renders from novel viewpoints. This suggests broad applicability in digital heritage, scientific visualization, and potentially even in fields requiring non-destructive 3D inspection of objects within transparent enclosures.
+
+VITRO demonstrates its efficacy in reconstructing 3D models of objects encased in refractive media. Experimental results show a significant reduction in reconstruction error, with VITRO achieving half the Chamfer distance compared to leading implicit, Gaussian, or coding-agent baselines on synthetic data. Crucially, on real specimens, the integration of RVH and Ref-IDU leads to a substantial reduction in haze, particularly when viewed from novel perspectives. This improvement is estimated to be around two-thirds, making VITRO highly applicable for digitizing delicate and valuable museum artifacts that are typically preserved in fluid-filled jars or resin.
 
 **Summary**
-VITRO represents a significant advancement in 3D reconstruction for objects encased in refractive media. By employing a specialized Gaussian ray tracing method and introducing innovative priors like RVH and Ref-IDU, it overcomes the limitations of previous techniques, achieving both high speed and improved visual fidelity. The practical benefits include enhanced digital archiving of museum specimens and more accurate visualization, especially in challenging real-world capture scenarios.
+
+VITRO represents a significant advancement in 3D reconstruction for objects within refractive containers. By decoupling the container and medium from the object and employing a novel Gaussian ray tracing approach, it achieves unprecedented rendering speeds. The integration of RVH and Ref-IDU further enhances reconstruction quality by addressing real-world capture artifacts like occlusions and reflections, effectively suppressing haze and improving accuracy. This makes VITRO a practical and powerful tool for digital preservation and scientific documentation of challenging museum specimens.
 
 </details>
 
@@ -377,19 +368,19 @@ Current video diffusion models excel at generating visually realistic cont...</s
 
 **Background**
 
-Current video diffusion models excel at generating visually realistic content but often fall short in producing physically plausible motion and interactions. While prior methods have leveraged external video understanding models for guidance, this work explores an alternative: extracting physical plausibility directly from the generative model itself. The core insight is that conditioning a video model on sparse keyframes significantly enhances the physical realism of interpolated sequences. This observation forms the foundation for the proposed SoPhy method.
+Current video diffusion models excel at generating visually realistic content but often fall short in producing physically accurate motion and interactions. Existing solutions typically involve leveraging knowledge from pre-trained video understanding models. This work explores an alternative, investigating whether inherent generative capabilities within the diffusion model itself can provide the necessary physical guidance. The core insight is that conditioning a video generation model on sparse keyframes significantly enhances the physical plausibility of interpolated sequences.
 
 **Technical Implementation**
 
-SoPhy employs a self-distillation strategy. A pretrained video diffusion model is first adapted for keyframe interpolation, acting as a "teacher." This teacher model is then used to guide a "student" model, which lacks explicit keyframe conditioning. The physical plausibility benefits learned by the teacher during interpolation are transferred to the student by aligning their intermediate feature representations. To further refine the teacher's capabilities, it is updated via an exponential moving average of the student's parameters, allowing it to benefit from the student's evolving physical plausibility.
+The proposed method, SoPhy, utilizes a self-distillation approach to imbue video generation with improved physical plausibility. It begins by fine-tuning a pre-trained video diffusion model for keyframe interpolation. This fine-tuned model then acts as a "teacher." A separate "student" model, without direct keyframe conditioning, is trained to mimic the teacher's intermediate feature representations. By aligning these pairwise feature relationships, the physical plausibility benefits learned during interpolation are transferred to the student's general video generation capabilities. The teacher model is further refined via an exponential moving average of the student's parameters, allowing it to progressively incorporate the student's improved physical understanding.
 
 **Application Scenarios**
 
-The primary application of SoPhy is in enhancing the physical realism of generated videos, particularly for tasks requiring coherent and believable motion. This could include generating realistic animations, simulating physical processes, or creating more convincing visual effects. By improving the intrinsic physical plausibility of the generated content, SoPhy reduces the need for complex post-processing or reliance on external, potentially less integrated, understanding models.
+SoPhy's primary application lies in enhancing the physical realism of generated videos, particularly in scenarios requiring accurate motion and interaction. This includes, but is not limited to, generating realistic animations for films and games, creating plausible simulations for scientific visualization, and producing more convincing synthetic data for training other AI systems. The method demonstrates superior performance compared to baseline approaches that rely solely on representation alignment with large pre-trained models, suggesting its effectiveness in producing more physically grounded video content.
 
 **Summary**
 
-SoPhy presents a novel self-distillation approach to imbue video diffusion models with improved physical plausibility. By leveraging the inherent benefits of keyframe interpolation within the generative model itself and transferring this knowledge through feature alignment, the method effectively enhances the realism of generated motion and interactions. Experimental results indicate superior performance compared to existing representation alignment baselines, suggesting a promising direction for more physically grounded video synthesis.
+SoPhy offers a novel self-distillation technique for improving the physical plausibility of video diffusion models. By leveraging the inherent benefits of keyframe interpolation and transferring this knowledge through intermediate feature alignment, the method enhances motion and interaction realism without external video understanding models. This approach represents a promising direction for generating more physically accurate and believable video content.
 
 </details>
 
@@ -397,13 +388,13 @@ SoPhy presents a novel self-distillation approach to imbue video diffusion model
 ### 5. [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342v1)
 👤 **Authors:** Guangzhao He, Linyi Jin, Pratul P. Srinivasan
 <details>
-<summary><strong>📄 Paper Summary:</strong> This article addresses a significant challenge in computer vision: accurately estimating m...</summary>
+<summary><strong>📄 Paper Summary:</strong> This article addresses a significant challenge in monocular depth estimation: accurately r...</summary>
 
-This article addresses a significant challenge in computer vision: accurately estimating metric scale from monocular images and videos. While relative geometry estimation is mature, achieving absolute metric depth often falters due to the scarcity of large-scale, real-world metric datasets. Existing methods frequently resort to synthetic data or limited sensor domains, leading to poor generalization on unconstrained inputs.
+This article addresses a significant challenge in monocular depth estimation: accurately recovering metric scale from unconstrained real-world imagery. While existing models excel at relative geometry, they falter in absolute scale due to the difficulty of acquiring large-scale, diverse, real-world metric depth data. Current approaches often resort to synthetic data or limited sensor domains, leading to poor generalization.
 
-The core technical innovation lies in an "agentic pipeline" designed to automatically identify and leverage "accidental rulers" within images. These rulers, objects with known or discoverable physical dimensions (e.g., a standard-sized door, a specific brand of soda can), serve as implicit scale references. The pipeline automates the detection of these objects, retrieves their typical size distributions from online sources, and then uses this information to convert estimated relative geometry into accurate metric depth. This approach effectively unlocks vast amounts of readily available, in-the-wild supervision.
+The core technical innovation lies in an "agentic pipeline" designed to automatically extract metric scale information from images and videos. This pipeline identifies "accidental rulers" – everyday objects with known or discoverable physical dimensions. By retrieving size distributions of these rulers and using them as scale references, the system converts relative scene geometry into accurate metric depth. This approach leverages readily available, in-the-wild supervision, circumventing the need for controlled environments or specialized sensors.
 
-The practical application of this pipeline is demonstrated through the curation of a substantial metric depth dataset comprising 100,000 frames from 2.3 million video clips. Training a monocular metric depth model on this dataset resulted in state-of-the-art performance, achieving a 24.2% reduction in average absolute relative error on standard benchmarks. This highlights the effectiveness of the agentic data curation strategy for generating scalable, real-world metric 3D vision training data, promising improved performance across diverse indoor and outdoor scenarios.
+The practical application of this pipeline is demonstrated through the curation of a large-scale, diverse metric depth dataset. This dataset, comprising 100,000 frames from 2.3 million video clips, was used to train a monocular metric depth model. The resulting model significantly outperforms existing state-of-the-art methods, achieving a 24.2% reduction in average absolute relative error across various indoor and outdoor benchmarks. This highlights the effectiveness of the agentic data curation approach for generating scalable and real-world grounded 3D vision training data.
 
 </details>
 
